@@ -19,6 +19,7 @@ for arch in arm64 x86_64; do
   swiftc -O -target $arch-apple-macos12.0 -o "$OUT/trv-$arch" main.swift
 done
 lipo -create "$OUT/trv-arm64" "$OUT/trv-x86_64" -output "$C/MacOS/$EXE"
+cp icon/AppIcon.icns "$C/Resources/"
 
 icon() { [[ "$MODE" == local ]] && echo "<key>CFBundleTypeIconFile</key><string>$1</string>" || true; }
 if [[ "$MODE" == local ]]; then
@@ -36,6 +37,7 @@ cat > "$C/Info.plist" <<PLIST
   <key>CFBundleDisplayName</key><string>${NAME}</string>
   <key>CFBundleExecutable</key><string>${EXE}</string>
   <key>NSHumanReadableCopyright</key><string>Copyright The UTRDVS Corporation.</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>${VERSION}</string>
   <key>CFBundleVersion</key><string>${BUILD}</string>

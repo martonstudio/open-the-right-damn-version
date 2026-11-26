@@ -1,0 +1,6 @@
+build/
+00_OLD/
+*.bak-*
+PLAN.md
+NEXT.md
+.DS_Store

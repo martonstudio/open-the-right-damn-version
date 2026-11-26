@@ -16,4 +16,4 @@ Mac only. macOS 12 or later, Intel and Apple Silicon.
 
 [☕ Buy me a coffee](https://buymeacoffee.com/martonstudio) · [marton.co](https://www.marton.co)
 
-Copyright The UTRDVS Corporation.
+Copyright The OTRDVS Corporation.

@@ -1,6 +1,6 @@
 # Open The Right Damn Version!
 
-Opens the right damn AE, Premiere or Indesign file, whichever you saved the damn project in. You are welcome.
+Opens the right damn AE, Premiere or Indesign version, whichever you saved your damn project in. You are welcome.
 
 ## Install
 

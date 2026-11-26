@@ -245,7 +245,7 @@ final class Delegate: NSObject, NSApplicationDelegate {
         let title = NSTextField(labelWithString: "Open The Right Damn Version!")
         title.font = .systemFont(ofSize: 26, weight: .heavy)
         let intro = NSTextField(wrappingLabelWithString:
-            "Opens the right damn AE, Premiere or Indesign file, whichever you saved the damn project in. " +
+            "Opens the right damn AE, Premiere or Indesign version, whichever you saved your damn project in. " +
             "You are welcome.")
         intro.font = .systemFont(ofSize: 15)
         status = NSTextField(wrappingLabelWithString: " ")

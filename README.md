@@ -4,13 +4,13 @@ Opens the right damn AE, Premiere or Indesign version, whichever you saved your 
 
 ## Install
 
-1. Download the zip from [Releases](../../releases). *(First release coming soon.)*
+1. [Download the zip](https://github.com/martonstudio/open-the-right-damn-version/releases/latest).
 2. Drag the app to Applications and open it.
 3. Press **USE IT**.
 
 ## Uninstall
 
-Open it, press **RESTORE**, bin it.
+Open it, press **RESTORE**, say yes to the macOS questions, bin it.
 
 Mac only. macOS 12 or later, Intel and Apple Silicon.
 
